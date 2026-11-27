@@ -3,8 +3,7 @@
 name: hellow
 
 # on tells when workflow should run
-on:
-  workflow_dispatch:
+on: workflow_dispatch
   
 # jobs tells what workflow should do there can be one or more then one jobs 
 #jobs its a oject 
